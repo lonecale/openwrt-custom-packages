@@ -8,12 +8,12 @@
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=nginx
-PKG_VERSION:=1.30.5
-PKG_RELEASE:=1
+PKG_VERSION:=1.30.7
+PKG_RELEASE:=3
 
 PKG_SOURCE:=nginx-$(PKG_VERSION).tar.gz
 PKG_SOURCE_URL:=https://nginx.org/download/
-PKG_HASH:=6c20565aa2325cb82216ae804f4a4ff1875179014759a381c42ddc8e11c4906d
+PKG_HASH:=2565b5c837050e958f70fb0f73c48e2bca4542ad349fd356f46fb0c72610bc6e
 
 PKG_MAINTAINER:=Thomas Heil <heil@terminal-consulting.de> \
 				Christian Marangi <ansuelsmth@gmail.com>
@@ -233,7 +233,7 @@ endef
 define Package/nginx-mod-lua-resty-lrucache
   $(call Package/nginx/default)
   TITLE:=Nginx Lua OpenResty lrucache module
-  DEPENDS:=@HAS_LUAJIT_ARCH +luajit2
+  DEPENDS:=@HAS_LUAJIT_ARCH +PACKAGE_nginx-mod-lua-resty-lrucache:luajit2
 endef
 
 define Package/nginx-mod-lua-resty-core
@@ -243,18 +243,18 @@ define Package/nginx-mod-lua-resty-core
 endef
 
 define Package/nginx-mod-lua-resty-lrucache/install
-	$(INSTALL_DIR) $(1)/usr/lib/lua/resty/lrucache
-	$(INSTALL_BIN) $(PKG_BUILD_DIR)/nginx-mod-lua-resty-lrucache/lib/resty/*.lua $(1)/usr/lib/lua/resty
-	$(INSTALL_BIN) $(PKG_BUILD_DIR)/nginx-mod-lua-resty-lrucache/lib/resty/lrucache/*.lua $(1)/usr/lib/lua/resty/lrucache
+	$(INSTALL_DIR) $(1)/usr/share/lua/resty/lrucache
+	$(INSTALL_DATA) $(PKG_BUILD_DIR)/nginx-mod-lua-resty-lrucache/lib/resty/*.lua $(1)/usr/share/lua/resty
+	$(INSTALL_DATA) $(PKG_BUILD_DIR)/nginx-mod-lua-resty-lrucache/lib/resty/lrucache/*.lua $(1)/usr/share/lua/resty/lrucache
 endef
 
 define Package/nginx-mod-lua-resty-core/install
-	$(INSTALL_DIR) $(1)/usr/lib/lua/ngx/ssl
-	$(INSTALL_DIR) $(1)/usr/lib/lua/resty/core
-	$(INSTALL_BIN) $(PKG_BUILD_DIR)/nginx-mod-lua-resty-core/lib/ngx/*.lua $(1)/usr/lib/lua/ngx
-	$(INSTALL_BIN) $(PKG_BUILD_DIR)/nginx-mod-lua-resty-core/lib/ngx/ssl/*.lua $(1)/usr/lib/lua/ngx/ssl
-	$(INSTALL_BIN) $(PKG_BUILD_DIR)/nginx-mod-lua-resty-core/lib/resty/*.lua $(1)/usr/lib/lua/resty
-	$(INSTALL_BIN) $(PKG_BUILD_DIR)/nginx-mod-lua-resty-core/lib/resty/core/*.lua $(1)/usr/lib/lua/resty/core
+	$(INSTALL_DIR) $(1)/usr/share/lua/ngx/ssl
+	$(INSTALL_DIR) $(1)/usr/share/lua/resty/core
+	$(INSTALL_DATA) $(PKG_BUILD_DIR)/nginx-mod-lua-resty-core/lib/ngx/*.lua $(1)/usr/share/lua/ngx
+	$(INSTALL_DATA) $(PKG_BUILD_DIR)/nginx-mod-lua-resty-core/lib/ngx/ssl/*.lua $(1)/usr/share/lua/ngx/ssl
+	$(INSTALL_DATA) $(PKG_BUILD_DIR)/nginx-mod-lua-resty-core/lib/resty/*.lua $(1)/usr/share/lua/resty
+	$(INSTALL_DATA) $(PKG_BUILD_DIR)/nginx-mod-lua-resty-core/lib/resty/core/*.lua $(1)/usr/share/lua/resty/core
 endef
 
 define Download/nginx-mod-headers-more
@@ -290,10 +290,10 @@ define Download/nginx-mod-ts
 endef
 
 define Download/nginx-mod-naxsi
-  SOURCE_DATE:=2022-09-14
-  SOURCE_VERSION:=d714f1636ea49a9a9f4f06dba14aee003e970834
-  URL:=https://github.com/nbs-system/naxsi.git
-  MIRROR_HASH:=b0cef5fbf842f283eb5f0686ddd1afcd07d83abd7027c8cfb3e84a2223a34797
+  SOURCE_DATE:=2025-01-05
+  SOURCE_VERSION:=b61ba37b3666b386c7a6d83fbcdf6ca3377395a1
+  URL:=https://github.com/wargio/naxsi.git
+  MIRROR_HASH:=c2f60a0f21a43aabfe4fda8665e2ef23bccc9dd73b202fad64e4212584982995
   PROTO:=git
 endef
 
@@ -356,7 +356,11 @@ $(foreach m,$(PKG_MOD_EXTRA),$(eval $(call Module/Download,$(m))))
 
 define Module/nginx-mod-naxsi/install
 	$(INSTALL_DIR) $(1)/etc/nginx
-	$(INSTALL_CONF) $(PKG_BUILD_DIR)/nginx-mod-naxsi/naxsi_config/naxsi_core.rules $(1)/etc/nginx
+	$(INSTALL_CONF) $(PKG_BUILD_DIR)/nginx-mod-naxsi/naxsi_rules/naxsi_core.rules $(1)/etc/nginx
+endef
+
+define Package/nginx-mod-naxsi/conffiles
+/etc/nginx/naxsi_core.rules
 endef
 
 define Quilt/Refresh/Package

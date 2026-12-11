@@ -1,7 +1,7 @@
-From f227da5a137d45d44d37e1d2be6427e9f7c247b3 Mon Sep 17 00:00:00 2001
+From 5dc84ec4addf2f42407cc54cb5c8d70fc8b26e11 Mon Sep 17 00:00:00 2001
 From: Jonas Karlman <jonas@kwiboo.se>
 Date: Tue, 6 Aug 2024 09:06:03 +0000
-Subject: [PATCH 04/13] avcodec/v4l2request: Add common decode support for
+Subject: [PATCH 04/11] avcodec/v4l2request: Add common decode support for
  hwaccels
 
 Add common support for decoding using the V4L2 Request API.
@@ -36,16 +36,17 @@ Signed-off-by: Jernej Skrabec <jernej.skrabec@gmail.com>
 Co-developed-by: Alex Bee <knaerzche@gmail.com>
 Signed-off-by: Alex Bee <knaerzche@gmail.com>
 Signed-off-by: Jonas Karlman <jonas@kwiboo.se>
+(cherry picked from commit 77b4c717f87fa56039f5b69fe7dccba3a3154ebd)
 ---
  configure                 |   3 +-
  libavcodec/hwconfig.h     |   2 +
- libavcodec/v4l2_request.c | 537 +++++++++++++++++++++++++++++++++++++-
- libavcodec/v4l2_request.h |  41 +++
+ libavcodec/v4l2_request.c | 537 ++++++++++++++++++++++++++++++++++++++++++++-
+ libavcodec/v4l2_request.h |  41 ++++
  4 files changed, 581 insertions(+), 2 deletions(-)
 
 --- a/configure
 +++ b/configure
-@@ -3403,7 +3403,7 @@ dxva2_deps="dxva2api_h DXVA2_ConfigPictu
+@@ -3351,7 +3351,7 @@ dxva2_deps="dxva2api_h DXVA2_ConfigPictu
  ffnvcodec_deps_any="libdl LoadLibrary"
  mediacodec_deps="android mediandk pthreads"
  nvdec_deps="ffnvcodec"
@@ -54,7 +55,7 @@ Signed-off-by: Jonas Karlman <jonas@kwiboo.se>
  v4l2_request_suggest="libdrm libudev"
  vaapi_x11_deps="xlib_x11"
  videotoolbox_hwaccel_deps="videotoolbox pthreads"
-@@ -7662,6 +7662,7 @@ if enabled v4l2_m2m; then
+@@ -7571,6 +7571,7 @@ if enabled v4l2_m2m; then
  fi
  
  if enabled v4l2_request; then
@@ -64,7 +65,7 @@ Signed-off-by: Jonas Karlman <jonas@kwiboo.se>
      v4l2_request_extralibs="$libudev_extralibs"
 --- a/libavcodec/hwconfig.h
 +++ b/libavcodec/hwconfig.h
-@@ -79,6 +79,8 @@ void ff_hwaccel_uninit(AVCodecContext *a
+@@ -81,6 +81,8 @@ void ff_hwaccel_uninit(AVCodecContext *a
      HW_CONFIG_HWACCEL(0, 0, 1, D3D11VA_VLD,  NONE,         ff_ ## codec ## _d3d11va_hwaccel)
  #define HWACCEL_D3D12VA(codec) \
      HW_CONFIG_HWACCEL(1, 1, 0, D3D12,        D3D12VA,      ff_ ## codec ## _d3d12va_hwaccel)
