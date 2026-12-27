@@ -3,22 +3,22 @@ Version: 7.0.3-1
 Depends: libc, libubox20230523, libubus20230605, libuci20130104, libpthread, libjson-c5, libblobmsg-json20230523, libuci-lua, libsqlite3-0, libcurl4
 Section: Base system
 Architecture: x86_64
-Installed-Size: 143266
+Installed-Size: 143272
 Filename: appfilter_7.0.3-1_x86_64.ipk
-Size: 144202
-SHA256sum: 8dbc860ff6477a3af6cccb97f895c29356bfc2b483b3979b8b7f8eb191effa81
+Size: 144211
+SHA256sum: a8346830fca99575ba00409b593cfae62a309fec5ed7c8c2740313addd359bf6
 Description:  OAF service 
 
 Package: ddns-go
-Version: 6.17.1-1
+Version: 6.17.8-1
 Depends: libc, ca-bundle
 License: MIT
 Section: net
 Architecture: x86_64
-Installed-Size: 4729435
-Filename: ddns-go_6.17.1-1_x86_64.ipk
-Size: 4721025
-SHA256sum: d9b3c012533db537184f4e9afa8fa205e014403da16a4da918ef20c7f9e147a8
+Installed-Size: 4747626
+Filename: ddns-go_6.17.8-1_x86_64.ipk
+Size: 4740362
+SHA256sum: f0c9313724dc7f8c6a57c10a1a8c1ceedcca6e53497df99ee024c00d246ef499
 Description:  A simple and easy-to-use IP binding domain name tool that supports IPV4 and IPV6.
 
 Package: luci-app-adguardhome
@@ -26,10 +26,10 @@ Version: 1.1.1
 Depends: libc, ca-certs, curl, luci-lua-runtime
 Section: luci
 Architecture: all
-Installed-Size: 91571
+Installed-Size: 91574
 Filename: luci-app-adguardhome_1.1.1_all.ipk
-Size: 92784
-SHA256sum: 2238c5b5d1e9ea417f72abaf1987a3eabdb35aa34fbd85d09fd0086da7cf1187
+Size: 92785
+SHA256sum: 9a0c40a369db9fd70a3cbfd46454f7d55a1b2f8d09bf51a670260a158aaf28fd
 Description:  LuCI support for AdGuardHome
 
 Package: luci-app-chatgpt-web
@@ -37,10 +37,10 @@ Version: 1.2.1
 Depends: libc, luci-lua-runtime
 Section: luci
 Architecture: all
-Installed-Size: 1241139
+Installed-Size: 1241140
 Filename: luci-app-chatgpt-web_1.2.1_all.ipk
-Size: 1241711
-SHA256sum: 4e163d83fed79e3e79c0344f6f58f74fae4329e9d64e28dd9448b491e792d919
+Size: 1241630
+SHA256sum: 5198f25b668c99176a4d9cde9e0468c2adc87dbaffcce893fbd1affb553675f3
 Description:  LuCI Support for chatgpt-web Client
 
 Package: luci-app-ddns-go
@@ -48,10 +48,10 @@ Version: 1.6.8
 Depends: libc, ddns-go
 Section: luci
 Architecture: all
-Installed-Size: 8289
+Installed-Size: 8293
 Filename: luci-app-ddns-go_1.6.8_all.ipk
 Size: 9151
-SHA256sum: 211a59d45fa34fcda01783394385c41ab4f91fd146f7aef042ef31c65457b0ab
+SHA256sum: 8944c6759210e942921c07aea4f7060f28f7e482db89696b83d04fba2537beed
 Description:  LuCI Support for Dynamic ddns-go Client
 
 Package: luci-app-eqosplus
@@ -62,8 +62,8 @@ Section: luci
 Architecture: all
 Installed-Size: 8004
 Filename: luci-app-eqosplus_1.3.0_all.ipk
-Size: 8888
-SHA256sum: 92cdea4bb9f24d15efddb617d4529cb34497d0dd6ae4ba8b38f151f548324da6
+Size: 8895
+SHA256sum: 6b82df272626f296695918f1272672528c1b70dee91bcb15d854e10ec5b0fbce
 Description:  LuCI support for Easy eqosplus(Support speed limit based on IP address).
 
 Package: luci-app-filemanager
@@ -74,8 +74,8 @@ Section: luci
 Architecture: all
 Installed-Size: 20276
 Filename: luci-app-filemanager_1.0.1_all.ipk
-Size: 21066
-SHA256sum: 8baf6bfe8cfb2b8f3de6a3f495d08da513b612825ba4105ff12c9e643ba88c78
+Size: 21071
+SHA256sum: b534011d82dc521471a366ea5cd47486364c5489135cb400ff098cd69f4267cf
 Description:  LuCI File Manager module
 
 Package: luci-app-kucat-config
@@ -83,10 +83,10 @@ Version: 2.2.1
 Depends: libc, curl
 Section: luci
 Architecture: all
-Installed-Size: 16092
+Installed-Size: 16086
 Filename: luci-app-kucat-config_2.2.1_all.ipk
-Size: 16874
-SHA256sum: 5dcc22caabe29251210d1b539dc078ff53c8088e54cb8cf2420b40ddd4bfee5c
+Size: 16873
+SHA256sum: eacabbd692cea815df0db9f74c853fd283f549157cafac6a4191d82e8a646780
 Description:  LuCI support for Kucat theme setting by sirpdboy
 
 Package: luci-app-lucky
@@ -94,22 +94,22 @@ Version: 3.0.3
 Depends: libc, lucky
 Section: luci
 Architecture: all
-Installed-Size: 4689
+Installed-Size: 4691
 Filename: luci-app-lucky_3.0.3_all.ipk
-Size: 5492
-SHA256sum: dd3c005562aa23f015a757d4b5db158ef050cf33e3a90fab0ad53b4c5cdba30b
+Size: 5485
+SHA256sum: 9030d7cf92135f7933eac1ffbf7033517c2c7e7e07937ef90c3af5f5af87668a
 Description:  LuCI Support for Dynamic lucky Client
 
 Package: luci-app-netdata
-Version: git-26.357.71737-c1d4c1d
+Version: git-26.361.31449-3bb8187
 Depends: libc, netdata-ssl, openssl-util
 License: GPL-3.0
 Section: luci
 Architecture: all
-Installed-Size: 2670
-Filename: luci-app-netdata_git-26.357.71737-c1d4c1d_all.ipk
-Size: 3534
-SHA256sum: f638ab75d5ccc7e1166eb24650c2d877defb2a073f9520f7cbead9512e730049
+Installed-Size: 2671
+Filename: luci-app-netdata_git-26.361.31449-3bb8187_all.ipk
+Size: 3539
+SHA256sum: 45085804e65014d367ac195553a4ec14214e134df3d4a3771878227b620e7382
 Description:  Real-time performance monitoring
 
 Package: luci-app-netwizard
@@ -120,8 +120,8 @@ Section: luci
 Architecture: all
 Installed-Size: 16690
 Filename: luci-app-netwizard_2.1.5_all.ipk
-Size: 17586
-SHA256sum: 3ff7eb22a36be691763869b2375861a231bf8193c3d810278ccafbe6e3bef5a9
+Size: 17592
+SHA256sum: 9073178ed3e4a9373036ee2fa92388eb73cdb164c5c7d3750b53ab8f30c790ab
 Description:  LuCI Support for netwizard.
 
 Package: luci-app-oaf
@@ -129,10 +129,10 @@ Version: 7.0
 Depends: libc, appfilter, kmod-oaf, luci-compat, luci-lib-jsonc, luci-lua-runtime
 Section: luci
 Architecture: all
-Installed-Size: 463835
+Installed-Size: 463840
 Filename: luci-app-oaf_7.0_all.ipk
-Size: 464756
-SHA256sum: bff3698ec01c04311f1985569ef58042b94a75d5a20381e40b9ef18eab6ce19c
+Size: 464762
+SHA256sum: a7302d812649613203763c2d286e59d3353f3838deacfce7920e149048349923
 Description:  LuCI app for OAF
 
 Package: luci-app-parentcontrol
@@ -141,10 +141,10 @@ Depends: libc, iptables-mod-filter, kmod-ipt-filter, luci-lua-runtime
 License: Apache-2.0
 Section: luci
 Architecture: all
-Installed-Size: 5780
+Installed-Size: 5784
 Filename: luci-app-parentcontrol_1.7.2_all.ipk
-Size: 6636
-SHA256sum: e4f02c7d342df291681c688ac082a1ca062d687c3876fa57455f1266bb7b6c79
+Size: 6653
+SHA256sum: 711f38fcc00076e303cdb0a1a3a3ee2f9009d02bc84dfcb1d0cdaca79a7309df
 Description:  LuCI support for Parent Control
 
 Package: luci-app-partexp
@@ -153,10 +153,10 @@ Depends: libc, fdisk, block-mount, bc, blkid, parted, btrfs-progs, losetup, resi
 License: Apache-2.0
 Section: luci
 Architecture: all
-Installed-Size: 15919
+Installed-Size: 15921
 Filename: luci-app-partexp_2.0.5_all.ipk
-Size: 16435
-SHA256sum: 4d48ee8aee9efbb80b7aaced5b4113d4ae8b4616ef66ea3a262387da56e7f20a
+Size: 16445
+SHA256sum: 5933ad1212cc1f501d8b182bbf9a970da66d4c7a45b742f9290999f15fd9cd03
 Description:  LuCI Support for Automatic Partition Mount
 
 Package: luci-app-smartdns
@@ -167,19 +167,19 @@ Section: luci
 Architecture: all
 Installed-Size: 10170
 Filename: luci-app-smartdns_1.2025.47.2_all.ipk
-Size: 11029
-SHA256sum: 814f9b44c7632f1fc6ca2f0092fcfb17949a1183fd0fa68e27a468c89280861e
+Size: 11028
+SHA256sum: a0f9cbeaf770bb6ef2407e2771c9f60e82828e0c10f56752ca30b47cbcd9daeb
 Description:  Provides Luci for smartdns
 
 Package: luci-app-syscontrol
-Version: git-26.357.71737-c1d4c1d
+Version: git-26.361.31449-3bb8187
 Depends: libc, luci-base
 Section: luci
 Architecture: all
-Installed-Size: 6204
-Filename: luci-app-syscontrol_git-26.357.71737-c1d4c1d_all.ipk
-Size: 7072
-SHA256sum: feacd1101392bec4d0824b33234c53a79ab348d6dc1504c53c7a79d743efaf0a
+Installed-Size: 6202
+Filename: luci-app-syscontrol_git-26.361.31449-3bb8187_all.ipk
+Size: 7082
+SHA256sum: cacaa0c31f651baac8107b94a53185431b0cad472d5eb0ecbbd8d1d12f52cc8c
 Description:  LuCI for System Control
 
 Package: luci-app-taskplan
@@ -188,10 +188,10 @@ Depends: libc
 License: GPL-2.0
 Section: luci
 Architecture: all
-Installed-Size: 7241
+Installed-Size: 7243
 Filename: luci-app-taskplan_3.0.0_all.ipk
-Size: 8204
-SHA256sum: fe8959b4740f437de1b3f139ae6768f399b6637a67ecbe5cbf92b0d8f491d507
+Size: 8205
+SHA256sum: c0b35798fbb98492fccdc6fe2227f2d904d6b8b620e01b86a6e94b2171939842
 Description:  Scheduled tasks and startup tasks management.
  Includes restart, shutdown, network restart, memory release,
  system cleaning, and custom scripts.
@@ -204,8 +204,8 @@ Section: luci
 Architecture: all
 Installed-Size: 13929
 Filename: luci-app-timecontrol_3.2.4_all.ipk
-Size: 14775
-SHA256sum: 2af9432a4c5de4da78484e4d75ef53d7517600791e82bacbeed9176640f80e11
+Size: 14778
+SHA256sum: 5b139cceb4c303644edd76282c33f4dd64f3acdcdcff2add7889174062ad6fa8
 Description:  LuCI support for Easy timecontrol for nftables(Internet time control).
 
 Package: luci-app-watchdog
@@ -213,10 +213,10 @@ Version: 1.0.8
 Depends: libc, watchdog
 Section: luci
 Architecture: all
-Installed-Size: 4529
+Installed-Size: 4531
 Filename: luci-app-watchdog_1.0.8_all.ipk
-Size: 5337
-SHA256sum: 471508d2619859e8af7a1a54abb32bedc0af1d8c4948930ce85ee059d402890f
+Size: 5334
+SHA256sum: eb51cee4adb57e0977ee39d70d6ac3a96b559e787f9f510ea64a94af00ce4ce7
 Description:  LuCI support for watchdog
 
 Package: luci-app-wechatpush
@@ -224,228 +224,228 @@ Version: 3.6.13
 Depends: libc, iputils-arping, curl, jq, bash, luci-lua-runtime
 Section: luci
 Architecture: all
-Installed-Size: 87472
+Installed-Size: 87467
 Filename: luci-app-wechatpush_3.6.13_all.ipk
-Size: 88482
-SHA256sum: ba50d8601b4d72b2abcbd190f5bcfe6e8f543b2446076218f9f74aad0a8cc302
+Size: 88484
+SHA256sum: 6854474ef1b4e57d08b79ec880a893948f781666f27781e83bc7e7bc2b1f5e17
 Description:  LuCI support for wechatpush
 
 Package: luci-i18n-adguardhome-zh-cn
-Version: git-26.357.71737-c1d4c1d
+Version: git-26.361.31449-3bb8187
 Depends: libc, luci-app-adguardhome
 Section: luci
 Architecture: all
 Installed-Size: 2681
-Filename: luci-i18n-adguardhome-zh-cn_git-26.357.71737-c1d4c1d_all.ipk
+Filename: luci-i18n-adguardhome-zh-cn_git-26.361.31449-3bb8187_all.ipk
 Size: 3452
-SHA256sum: 7e88c6dd9c5062be775006af00881f97667738197ea681849545df4cd402cb91
+SHA256sum: 17203cd3b04872d1eef8aa4e3f9c8283a4098c352ecea7aa5115253bfcc43370
 Description:  Translation for luci-app-adguardhome - 简体中文 (Chinese Simplified)
 
 Package: luci-i18n-chatgpt-web-zh-cn
-Version: git-26.357.71737-c1d4c1d
+Version: git-26.361.31449-3bb8187
 Depends: libc, luci-app-chatgpt-web
 Section: luci
 Architecture: all
-Installed-Size: 1045
-Filename: luci-i18n-chatgpt-web-zh-cn_git-26.357.71737-c1d4c1d_all.ipk
-Size: 1806
-SHA256sum: 2a534ea07b30715cdb9c75d9c4780dc251fe1fb619d6617b1dd2841bb77b444f
+Installed-Size: 1047
+Filename: luci-i18n-chatgpt-web-zh-cn_git-26.361.31449-3bb8187_all.ipk
+Size: 1801
+SHA256sum: 121250fdda73d9436919d7860c65e786d7865b5b0bacc2cd2b5d9c96a44d1b1c
 Description:  Translation for luci-app-chatgpt-web - 简体中文 (Chinese Simplified)
 
 Package: luci-i18n-ddns-go-zh-cn
-Version: git-26.357.71737-c1d4c1d
+Version: git-26.361.31449-3bb8187
 Depends: libc, luci-app-ddns-go
 Section: luci
 Architecture: all
-Installed-Size: 1795
-Filename: luci-i18n-ddns-go-zh-cn_git-26.357.71737-c1d4c1d_all.ipk
-Size: 2588
-SHA256sum: c24b8811473c8a08682517dafaf896036cb1283e23b0d5858ea19b7e30d2c4ef
+Installed-Size: 1809
+Filename: luci-i18n-ddns-go-zh-cn_git-26.361.31449-3bb8187_all.ipk
+Size: 2601
+SHA256sum: e802ebfa6eb151dee74c94d2d8e5115403cf686f9a18eaf28387e2ec26c454cd
 Description:  Translation for luci-app-ddns-go - 简体中文 (Chinese Simplified)
 
 Package: luci-i18n-eqosplus-zh-cn
-Version: git-26.357.71737-c1d4c1d
+Version: git-26.361.31449-3bb8187
 Depends: libc, luci-app-eqosplus
 License: Apache-2.0
 Section: luci
 Architecture: all
-Installed-Size: 948
-Filename: luci-i18n-eqosplus-zh-cn_git-26.357.71737-c1d4c1d_all.ipk
-Size: 1756
-SHA256sum: e5b7ccb5a4c9535cc67f761e836127b76f71f579b9f28cf9029e51e445b368df
+Installed-Size: 950
+Filename: luci-i18n-eqosplus-zh-cn_git-26.361.31449-3bb8187_all.ipk
+Size: 1754
+SHA256sum: b2cfb7f1322ec09cb13441f7844484f131ddf52180769501c8d0743340c1083e
 Description:  Translation for luci-app-eqosplus - 简体中文 (Chinese Simplified)
 
 Package: luci-i18n-filemanager-zh-cn
-Version: git-26.357.71737-c1d4c1d
+Version: git-26.361.31449-3bb8187
 Depends: libc, luci-app-filemanager
 License: Apache-2.0
 Section: luci
 Architecture: all
-Installed-Size: 2410
-Filename: luci-i18n-filemanager-zh-cn_git-26.357.71737-c1d4c1d_all.ipk
-Size: 3188
-SHA256sum: c729fa6d0f1712d6d8eb0a7817745233300c3c737d2df79d5ef21918bcd822ab
+Installed-Size: 2411
+Filename: luci-i18n-filemanager-zh-cn_git-26.361.31449-3bb8187_all.ipk
+Size: 3181
+SHA256sum: 108acf4470158722790badb45cdadd46d8a72193b66d3e8ba063927cea124790
 Description:  Translation for luci-app-filemanager - 简体中文 (Chinese Simplified)
 
 Package: luci-i18n-kucat-config-zh-cn
-Version: git-26.357.71737-c1d4c1d
+Version: git-26.361.31449-3bb8187
 Depends: libc, luci-app-kucat-config
 Section: luci
 Architecture: all
-Installed-Size: 3055
-Filename: luci-i18n-kucat-config-zh-cn_git-26.357.71737-c1d4c1d_all.ipk
-Size: 3812
-SHA256sum: bb28ccfe81206de532c5dc28667cf03e0f67d24b71ba2e838d5c7858dd2140a5
+Installed-Size: 3054
+Filename: luci-i18n-kucat-config-zh-cn_git-26.361.31449-3bb8187_all.ipk
+Size: 3815
+SHA256sum: 5f7517bcfa4e4207cc0d39d961ade8383e82b8582e0c7162cf54c3d72c8e27a0
 Description:  Translation for luci-app-kucat-config - 简体中文 (Chinese Simplified)
 
 Package: luci-i18n-lucky-zh-cn
-Version: git-26.357.71737-c1d4c1d
+Version: git-26.361.31449-3bb8187
 Depends: libc, luci-app-lucky
 Section: luci
 Architecture: all
-Installed-Size: 971
-Filename: luci-i18n-lucky-zh-cn_git-26.357.71737-c1d4c1d_all.ipk
-Size: 1737
-SHA256sum: bca97647f1e137018dd573a41783cac472203a8f4789964cc852e49c0ba4a86a
+Installed-Size: 957
+Filename: luci-i18n-lucky-zh-cn_git-26.361.31449-3bb8187_all.ipk
+Size: 1720
+SHA256sum: ae05be86e3f02a111468f347bfdb1d2443e4b213fad066d1830fbdbf9971617e
 Description:  Translation for luci-app-lucky - 简体中文 (Chinese Simplified)
 
 Package: luci-i18n-netdata-zh-cn
-Version: git-26.357.71737-c1d4c1d
+Version: git-26.361.31449-3bb8187
 Depends: libc, luci-app-netdata
 License: GPL-3.0
 Section: luci
 Architecture: all
-Installed-Size: 952
-Filename: luci-i18n-netdata-zh-cn_git-26.357.71737-c1d4c1d_all.ipk
-Size: 1750
-SHA256sum: d8a2cde21649d7f233c459144d65b675ba041bb1606407f6d14533eab083568d
+Installed-Size: 953
+Filename: luci-i18n-netdata-zh-cn_git-26.361.31449-3bb8187_all.ipk
+Size: 1752
+SHA256sum: d0e841430fe079b920fc9847f63ed11ac8d1c9ee062db846ecb777656d69debe
 Description:  Translation for luci-app-netdata - 简体中文 (Chinese Simplified)
 
 Package: luci-i18n-netwizard-zh-cn
-Version: git-26.357.71737-c1d4c1d
+Version: git-26.361.31449-3bb8187
 Depends: libc, luci-app-netwizard
 License: GPLv3
 Section: luci
 Architecture: all
 Installed-Size: 2797
-Filename: luci-i18n-netwizard-zh-cn_git-26.357.71737-c1d4c1d_all.ipk
-Size: 3585
-SHA256sum: 4f2a22848f41315e31c32422486c9e0817e76bbd9ddca6c6759ff65f1edfa443
+Filename: luci-i18n-netwizard-zh-cn_git-26.361.31449-3bb8187_all.ipk
+Size: 3593
+SHA256sum: bdf188432abd8b175d1fc163eed705b604e38a2aa35fa45d2644d25f9b94c9ba
 Description:  Translation for luci-app-netwizard - 简体中文 (Chinese Simplified)
 
 Package: luci-i18n-oaf-zh-cn
-Version: git-26.357.71737-c1d4c1d
+Version: git-26.361.31449-3bb8187
 Depends: libc, luci-app-oaf
 Section: luci
 Architecture: all
 Installed-Size: 12204
-Filename: luci-i18n-oaf-zh-cn_git-26.357.71737-c1d4c1d_all.ipk
-Size: 12927
-SHA256sum: 87ba47cc1198d62e1a9e3670a7dd75681199dda2495ea2a504f49884992770e0
+Filename: luci-i18n-oaf-zh-cn_git-26.361.31449-3bb8187_all.ipk
+Size: 12926
+SHA256sum: 999317b18d8eeaaf232edd3668209c7ed92b60185d4da3cf40fb3d5530c12340
 Description:  Translation for luci-app-oaf - 简体中文 (Chinese Simplified)
 
 Package: luci-i18n-parentcontrol-zh-cn
-Version: git-26.357.71737-c1d4c1d
+Version: git-26.361.31449-3bb8187
 Depends: libc, luci-app-parentcontrol
 License: Apache-2.0
 Section: luci
 Architecture: all
-Installed-Size: 569
-Filename: luci-i18n-parentcontrol-zh-cn_git-26.357.71737-c1d4c1d_all.ipk
-Size: 1338
-SHA256sum: babd2ed1ae91cf83fc90cf9ae6993632255dc683ae7b5986d17df7f33e488862
+Installed-Size: 568
+Filename: luci-i18n-parentcontrol-zh-cn_git-26.361.31449-3bb8187_all.ipk
+Size: 1340
+SHA256sum: 48499e15178fa9efd06dee050dea0c9850064871947456fca0f7b43c620aaec4
 Description:  Translation for luci-app-parentcontrol - 简体中文 (Chinese Simplified)
 
 Package: luci-i18n-partexp-zh-cn
-Version: git-26.357.71737-c1d4c1d
+Version: git-26.361.31449-3bb8187
 Depends: libc, luci-app-partexp
 License: Apache-2.0
 Section: luci
 Architecture: all
 Installed-Size: 1734
-Filename: luci-i18n-partexp-zh-cn_git-26.357.71737-c1d4c1d_all.ipk
-Size: 2539
-SHA256sum: 314485c82ec55fd29ecc1e5534fa013645bb823f0d551952465094bf27080cf8
+Filename: luci-i18n-partexp-zh-cn_git-26.361.31449-3bb8187_all.ipk
+Size: 2538
+SHA256sum: c3526fcfc1b517bb5999787d4347fb76f9a6731b6b4ba9a571dfd8c124c06006
 Description:  Translation for luci-app-partexp - 简体中文 (Chinese Simplified)
 
 Package: luci-i18n-smartdns-zh-cn
-Version: git-26.357.71737-c1d4c1d
+Version: git-26.361.31449-3bb8187
 Depends: libc, luci-app-smartdns
 License: GPL-3.0-or-later
 Section: luci
 Architecture: all
-Installed-Size: 6422
-Filename: luci-i18n-smartdns-zh-cn_git-26.357.71737-c1d4c1d_all.ipk
-Size: 7260
-SHA256sum: 02a5c9fb3b14eaa23b761cdc80b1622515b788124be09c8e9c5d00d8937e6986
+Installed-Size: 6421
+Filename: luci-i18n-smartdns-zh-cn_git-26.361.31449-3bb8187_all.ipk
+Size: 7262
+SHA256sum: 809328a31e675d05f0827e2de71d78ffaa87547b1879658f3e6e59e8af6e2a34
 Description:  Translation for luci-app-smartdns - 简体中文 (Chinese Simplified)
 
 Package: luci-i18n-syscontrol-zh-cn
-Version: git-26.357.71737-c1d4c1d
+Version: git-26.361.31449-3bb8187
 Depends: libc, luci-app-syscontrol
 Section: luci
 Architecture: all
 Installed-Size: 674
-Filename: luci-i18n-syscontrol-zh-cn_git-26.357.71737-c1d4c1d_all.ipk
-Size: 1458
-SHA256sum: e08580b20850e8f627d59165039cddf7310843027e0d32b735c10566dc93ce06
+Filename: luci-i18n-syscontrol-zh-cn_git-26.361.31449-3bb8187_all.ipk
+Size: 1460
+SHA256sum: 456f4b7084ea434a520f6ce218eb9026264d1a65a4e83debd29faf81fb7b67fd
 Description:  Translation for luci-app-syscontrol - 简体中文 (Chinese Simplified)
 
 Package: luci-i18n-taskplan-zh-cn
-Version: git-26.357.71737-c1d4c1d
+Version: git-26.361.31449-3bb8187
 Depends: libc, luci-app-taskplan
 License: GPL-2.0
 Section: luci
 Architecture: all
-Installed-Size: 2464
-Filename: luci-i18n-taskplan-zh-cn_git-26.357.71737-c1d4c1d_all.ipk
+Installed-Size: 2465
+Filename: luci-i18n-taskplan-zh-cn_git-26.361.31449-3bb8187_all.ipk
 Size: 3216
-SHA256sum: 0482186d87927855aebd32ea709f8d77fe102e0b08b8ad842408ebf192af0548
+SHA256sum: 16205b2446151c1df08140ee811742eabda0f7956726acb101525d66d10b4177
 Description:  Translation for luci-app-taskplan - 简体中文 (Chinese Simplified)
 
 Package: luci-i18n-timecontrol-zh-cn
-Version: git-26.357.71737-c1d4c1d
+Version: git-26.361.31449-3bb8187
 Depends: libc, luci-app-timecontrol
 License: Apache-2.0
 Section: luci
 Architecture: all
-Installed-Size: 1309
-Filename: luci-i18n-timecontrol-zh-cn_git-26.357.71737-c1d4c1d_all.ipk
-Size: 2120
-SHA256sum: 2ad5ebb1dfee1c7a708d9f5f5bd64c5033da955d053cc3b2b9f03e108285b69b
+Installed-Size: 1310
+Filename: luci-i18n-timecontrol-zh-cn_git-26.361.31449-3bb8187_all.ipk
+Size: 2122
+SHA256sum: 5000ee113545aaddc43409889aaa03e0feb2a70f02338f10fe3db06abab86094
 Description:  Translation for luci-app-timecontrol - 简体中文 (Chinese Simplified)
 
 Package: luci-i18n-watchdog-zh-cn
-Version: git-26.357.71737-c1d4c1d
+Version: git-26.361.31449-3bb8187
 Depends: libc, luci-app-watchdog
 Section: luci
 Architecture: all
 Installed-Size: 2931
-Filename: luci-i18n-watchdog-zh-cn_git-26.357.71737-c1d4c1d_all.ipk
-Size: 3687
-SHA256sum: 11a19431abd2ccde6c4bbcdd0d3aeeb1ff46732bab7c4f9b65e19a83dd674880
+Filename: luci-i18n-watchdog-zh-cn_git-26.361.31449-3bb8187_all.ipk
+Size: 3690
+SHA256sum: e7166d1a79b1c74ed2e945052eed36c6fe9e807e1aca80f5fe1a1105bd6d50db
 Description:  Translation for luci-app-watchdog - 简体中文 (Chinese Simplified)
 
 Package: luci-i18n-wechatpush-zh-cn
-Version: git-26.357.71737-c1d4c1d
+Version: git-26.361.31449-3bb8187
 Depends: libc, luci-app-wechatpush
 Section: luci
 Architecture: all
 Installed-Size: 13034
-Filename: luci-i18n-wechatpush-zh-cn_git-26.357.71737-c1d4c1d_all.ipk
-Size: 13801
-SHA256sum: c6c36244e8c4225fcba16542a916cbe10da79fccbf76052a904ac07fcf7c59a3
+Filename: luci-i18n-wechatpush-zh-cn_git-26.361.31449-3bb8187_all.ipk
+Size: 13797
+SHA256sum: 93c5d39d1923c4e6e4b76732b4629b4ec75d3a125efe4e465f79405795595ace
 Description:  Translation for luci-app-wechatpush - 简体中文 (Chinese Simplified)
 
 Package: luci-theme-kucat
-Version: 3.3.2
+Version: 3.4.1
 Depends: libc, wget, curl, jsonfilter
 Section: luci
 Architecture: all
-Installed-Size: 909463
-Filename: luci-theme-kucat_3.3.2_all.ipk
-Size: 910319
-SHA256sum: b16b7fa06f4111ba8b06e86d10ff27d7b9a72a6bc8e3932ed910a19c8758e228
+Installed-Size: 910740
+Filename: luci-theme-kucat_3.4.1_all.ipk
+Size: 911519
+SHA256sum: fff0f0c41e7166071deb9e647b17371ca63b5b8669860b5f1a6b06cd574aaa1d
 Description:  Kucat Theme by sirpdboy
 
 Package: lucky
@@ -454,10 +454,10 @@ Depends: libc
 License: GPL-3.0-only
 Section: net
 Architecture: x86_64
-Installed-Size: 10885853
+Installed-Size: 10885852
 Filename: lucky_2.27.2-1_x86_64.ipk
-Size: 10888418
-SHA256sum: 1408e93aec778c2f652b367718b6d1d0b7549b394a88b5c2f1b4baa6d85a7add
+Size: 10888415
+SHA256sum: c88d79e8ed91dcd916b7be36da33c7860efcf81b92a33d0a9ad7932c6c7baf6c
 Description:  Main functions of Lucky: ipv4/ipv6 portforward,ddns,IOT wake on lan ,reverse proxy and more...
 
 Package: naiveproxy
@@ -466,10 +466,10 @@ Depends: libc, libatomic1
 License: BSD 3-Clause
 Section: net
 Architecture: x86_64
-Installed-Size: 4198996
+Installed-Size: 4198994
 Filename: naiveproxy_154.0.8037.49.5-1_x86_64.ipk
-Size: 4195770
-SHA256sum: 16e01a4443632bb758ffd401fd6b88eab505073d4988b87b8a997189b55c1f18
+Size: 4195787
+SHA256sum: ca716e0dfbe051516bd2d1f73597f26ee3cf1f06ea29e91745473eb9fa984cda
 Description:  NaïveProxy uses Chrome's network stack to camouflage traffic with strong
  censorship resistance and low detectability. Reusing Chrome's stack also
  ensures best practices in performance and security.
@@ -481,10 +481,10 @@ License: GPL-3.0-or-later
 Section: admin
 CPE-ID: cpe:/a:my-netdata:netdata
 Architecture: x86_64
-Installed-Size: 8018847
+Installed-Size: 8018868
 Filename: netdata-ssl_1.33.1-4_x86_64.ipk
-Size: 7987085
-SHA256sum: ebecf9640e5af10470179fc2f03119355ef436a7bfd0293d7fdd401b8efd19d0
+Size: 7987977
+SHA256sum: 706ed052eadf353a54598429b564ccac4ed2c076f9b22ae99659c358fd779e4e
 Description:  netdata is a highly optimized Linux daemon providing real-time performance
  monitoring for Linux systems, applications and SNMP devices over the web.
  
@@ -496,9 +496,9 @@ Version: 1-6
 Depends: libc, curl, bash
 Section: utils
 Architecture: x86_64
-Installed-Size: 7427
+Installed-Size: 7426
 Filename: watchdog_1-6_x86_64.ipk
 Size: 8238
-SHA256sum: 7cdeeecebbdfef6353d3e40f579ff5c181dbca78df2abe93e2b2911935eefcab
+SHA256sum: 1a6d0a81903f17d9aac8fd63e441ceec4162e61d842e8fc2cd6240009bac2aa4
 Description:  Routing Security Watchdog for OpenWrt  @sirpdboy  <herboy2008@gmail.com>
 
